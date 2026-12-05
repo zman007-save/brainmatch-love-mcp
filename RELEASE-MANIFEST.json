@@ -1,0 +1,114 @@
+{
+  "format": "brainmatch-public-content-release",
+  "format_version": "1.0.0",
+  "prepared_on": "2026-12-04",
+  "title": "Love MCP by Brain Match",
+  "service_version": "0.1.0",
+  "contract_version": "1.1.0",
+  "public_endpoint": "https://brainmatch.love/mcp",
+  "transport": "streamable-http",
+  "authentication": "none",
+  "scope": "Public documentation and conversation content only. No app/runtime source, private matching framework, personal records, research participant data, deployment configuration or credentials.",
+  "contents": {
+    "questions": 24,
+    "original_questions": 20,
+    "adapted_public_domain_ipip_questions": 4,
+    "prompts": 3,
+    "tools": [
+      "brain",
+      "neuron",
+      "brain_map",
+      "vision",
+      "heart"
+    ],
+    "question_bank_version": "2026-12-04.3",
+    "prompt_package_version": "2026-12-04.1"
+  },
+  "license_scope": {
+    "cc_by_4_original_wording": [
+      "question-bank.json",
+      "prompts.json"
+    ],
+    "notice": "OPEN-CONTENT-LICENSE.txt",
+    "attribution": "ATTRIBUTION.md",
+    "underlying_ipip_items": "Public domain; provenance retained per adapted question.",
+    "application_framework_and_logo": "Not licensed by this content notice; not included in this package."
+  },
+  "publication_evidence": "The exact official Registry version was read back active as recorded below. No directory approval elsewhere, search indexing, named-client installation or matching outcome is asserted.",
+  "allowed_files": [
+    "AGENT-GUIDE.md",
+    "ATTRIBUTION.md",
+    "OPEN-CONTENT-LICENSE.txt",
+    "README.md",
+    "RELEASE-MANIFEST.json",
+    "mcp-tools.json",
+    "prompts.json",
+    "question-bank.json",
+    "server.json"
+  ],
+  "integrity": {
+    "algorithm": "SHA-256",
+    "coverage": "Exact bytes of the eight payload files below. This manifest is intentionally not self-hashed; record its SHA-256 separately during release review."
+  },
+  "files": [
+    {
+      "path": "AGENT-GUIDE.md",
+      "bytes": 13219,
+      "sha256": "6ba7721ada8c61870e6739810cdb939ba47c62a78090ae8a6b8727fa078dbe09",
+      "source_kind": "original_release_documentation"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 2860,
+      "sha256": "0637243af8ce5cde4f6ac90fea80ebb8572edfefab56a0da393df68ce4e8a043",
+      "source_kind": "original_release_documentation"
+    },
+    {
+      "path": "OPEN-CONTENT-LICENSE.txt",
+      "bytes": 1378,
+      "sha256": "c83d9235a5e163f3201a3936011af4380f677bf3ccb6257743401b00a0b86332",
+      "source_url": "https://brainmatch.love/OPEN-CONTENT-LICENSE.txt"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9997,
+      "sha256": "d98249053589b55bf20fac2d70f78ad13a3606b788cffc935d8c97d9d9a7a8ec",
+      "source_kind": "original_release_documentation"
+    },
+    {
+      "path": "mcp-tools.json",
+      "bytes": 45098,
+      "sha256": "9491e64e287f32475f9b95e315d2c5ca631becd32946cd7d8e1f6c3f6506e700",
+      "source_url": "https://brainmatch.love/mcp-tools.json"
+    },
+    {
+      "path": "prompts.json",
+      "bytes": 1760,
+      "sha256": "02aea39951bc00ddf17f9c57bcfbcaef0e32495e1eaab984d6d5501774375903",
+      "source_url": "https://brainmatch.love/prompts.json"
+    },
+    {
+      "path": "question-bank.json",
+      "bytes": 17263,
+      "sha256": "59478aefb89f0b196056bc89efde19a8ca81802f8a1adf9610ff2e154282d6bb",
+      "source_url": "https://brainmatch.love/question-bank.json"
+    },
+    {
+      "path": "server.json",
+      "bytes": 581,
+      "sha256": "212ba2c79754d19f0e43e5853e572fa0cb1eddfbf032ac06585fc13f194fcbdb",
+      "source_kind": "prepared_public_service_descriptor"
+    }
+  ],
+  "registry_publication": {
+    "name": "love.brainmatch/love-mcp",
+    "version": "0.1.0",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/love.brainmatch%2Flove-mcp/versions/0.1.0",
+    "status": "active",
+    "isLatest": true,
+    "published_at_utc": "2026-12-05T04:45:08.629643Z",
+    "verified_on": "2026-12-04",
+    "verification_timezone": "America/Los_Angeles",
+    "canonical_descriptor_sha256": "47566f48d6e51dc01980b4d8319fa815fe5ea7dc68b1ea642374e4905534d39e"
+  }
+}

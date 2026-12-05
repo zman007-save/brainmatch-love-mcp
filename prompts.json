@@ -1,0 +1,26 @@
+{
+  "name": "Brain Match open prompts",
+  "version": "2026-12-04.1",
+  "license": "CC-BY-4.0",
+  "attribution": "Brain Match / Turing Creative LLC",
+  "prompts": [
+    {
+      "name": "brainmatch-reflection",
+      "title": "Explore what matters to you",
+      "description": "One original, positive relationship question at a time.",
+      "text": "Help me reflect on what I want in a relationship. Use Love MCP to ask one positive question at a time. Let me skip, pause, or ask why. Do not infer sensitive traits, score people, or ask about money, conflict, or health. Do not send my answers to Brain Match or save a profile without a separate reviewed choice. Explain that my chosen AI assistant processes what I type here."
+    },
+    {
+      "name": "brainmatch-sharing-review",
+      "title": "Understand the sharing choices",
+      "description": "Explain the planned privacy controls without accessing personal records.",
+      "text": "Use Love MCP’s public data-controls information to explain saving, discoverability, sharing selected titled items with one chosen recipient, revoking future access, and reviewing deletion before confirmation. Do not claim that a profile was read, saved, shared, or deleted. Never infer approval from silence."
+    },
+    {
+      "name": "brainmatch-introduction-explanation",
+      "title": "Understand a thoughtful introduction",
+      "description": "Explain future introductions without inventing participants.",
+      "text": "Explain how a future Love MCP introduction could cite mutually shared interests and intentions in plain language. Do not invent people or actual matches, rank people, give compatibility percentages, or promise a relationship. State clearly that matching is unreleased."
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "name": "Brain Match public conversation questions",
+  "version": "2026-12-04.3",
+  "original_wording_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Brain Match / Turing Creative LLC",
+  "scope": "Public questions only. No user answers or participant data.",
+  "limitation": "Optional conversation prompts. Not a validated personality scale or a prediction of relationship success.",
+  "ipip": {
+    "permission": "https://ipip.ori.org/newPermission.htm",
+    "source": "https://ipip.ori.org/newBigFive5broadKey.htm",
+    "status": "Underlying IPIP items are public domain; adaptations are identified individually."
+  },
+  "contexts": [
+    "single",
+    "new_connection",
+    "couple"
+  ],
+  "topics": [
+    "all",
+    "care",
+    "appreciation",
+    "listening",
+    "time_together",
+    "intentions",
+    "curiosity",
+    "profile",
+    "personality"
+  ],
+  "questions": [
+    {
+      "id": "care-small-gesture",
+      "topic": "care",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "When you care about someone, what is one small way you naturally show it?",
+      "why": "This invites you to describe care in your own words. Using an answer for matching and showing it to someone are separate choices.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "appreciation-small-moment",
+      "topic": "appreciation",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What is one small gesture that helps you feel appreciated?",
+      "why": "Different gestures matter to different people. Naming yours can help someone understand what you value.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "listening-feel-heard",
+      "topic": "listening",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What does someone do that helps you feel really listened to?",
+      "why": "This helps you describe the kind of attention you enjoy without giving you a label or a score.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "together-ordinary-day",
+      "topic": "time_together",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What kind of ordinary day would you enjoy sharing with someone?",
+      "why": "An everyday picture can express what you enjoy. There is no preferred answer.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "intentions-room-to-grow",
+      "topic": "intentions",
+      "contexts": [
+        "single",
+        "new_connection"
+      ],
+      "text": "What would you like a new connection to have room to become?",
+      "why": "Stating your intentions creates a clearer starting point. You can change your answer later.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "curiosity-share-interest",
+      "topic": "curiosity",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What is something you enjoy that you would love to introduce someone to?",
+      "why": "Sharing an interest can offer a natural way to begin a conversation.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "couple-moment-to-repeat",
+      "topic": "time_together",
+      "contexts": [
+        "couple"
+      ],
+      "text": "What is a small moment together that you would enjoy making more time for?",
+      "why": "This makes room for something you already enjoy together, without judging either person.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "appreciation-in-own-words",
+      "topic": "appreciation",
+      "contexts": [
+        "new_connection",
+        "couple"
+      ],
+      "text": "What is something you have enjoyed learning about this person?",
+      "why": "This invites a specific, kind observation. Share it only if you want to.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-name",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What name would you like to use on a future profile, if you choose to make one?",
+      "why": "A chosen display name can be different from your legal name. You may skip this; it is not saved by this tool.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-pronouns",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Would you like to include your pronouns, or leave that field blank?",
+      "why": "This is optional self-description. Nothing is inferred from your name, writing or pictures.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-gender",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "How would you describe your gender: man, woman, non-binary, or other in your own words? You can skip for now.",
+      "why": "Your gender is your own description. Other lets you type up to 100 characters; that text is never used to guess a different category. Saving it, using it for matching, and sharing it with another person are separate choices. The public tool does not accept or save your answer.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-interested-in",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Who would you like to meet: men, women, non-binary people, or everyone? You can choose more than one specific group, or skip for now.",
+      "why": "Everyone is an explicit choice that includes all self-described genders. Nothing is selected by default. Future introductions require both people’s stated preferences to agree and both to permit matching use; other eligibility checks still apply. Preferences are not automatically shared or saved by this public tool.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-education",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Would you like to share a college, school, or another learning path that matters to you?",
+      "why": "Education can be part of your story. It is optional and does not establish anyone’s worth or relationship potential.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-height",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Would you like to include your height and preferred unit, or skip it?",
+      "why": "Height is an optional profile detail. We do not infer it from a picture.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-religion",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Would you like to describe a religion, belief, or tradition that matters to you, or keep this private?",
+      "why": "Beliefs can be sensitive. This is optional, must be self-described, and needs a separate choice before storage or sharing.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-hobbies",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Which hobbies or interests would you enjoy telling someone about?",
+      "why": "Your interests can give an introduction a natural starting point. Share as little or as much as you choose.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-languages",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Which languages would you enjoy using with someone you get to know?",
+      "why": "This is an optional communication preference. It does not infer nationality, ethnicity or background.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-work",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Is there a kind of work, study, or creative project you would enjoy mentioning?",
+      "why": "You can share a broad description without naming an employer, workplace address, or anything confidential.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-pets",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Are animals or pets part of the everyday life you would like to share?",
+      "why": "This helps you describe a practical preference in your own words. There is no preferred answer.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "profile-family-future",
+      "topic": "profile",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Is there something about your hopes for family life that you would like a future partner to understand?",
+      "why": "This is optional. You can describe a hope, say you are still exploring, or keep it private.",
+      "optional": true,
+      "provenance": {
+        "kind": "original",
+        "author": "Brain Match / Turing Creative LLC",
+        "license": "CC-BY-4.0",
+        "validation": "Original conversation prompt; not a validated assessment."
+      }
+    },
+    {
+      "id": "ipip-curiosity-about-people",
+      "topic": "personality",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What do you most enjoy learning about another person?",
+      "why": "This is an optional reflection adapted from a public-domain IPIP item. It is not a scored personality assessment, a label, or a prediction of relationship success.",
+      "provenance": {
+        "kind": "adapted_public_domain_item",
+        "source": "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "permission": "https://ipip.ori.org/newPermission.htm",
+        "original_item": "Am interested in people.",
+        "attribution": "International Personality Item Pool, Goldberg Big-Five Factor Markers",
+        "validation": "Adapted conversational wording; not a validated scale."
+      },
+      "optional": true
+    },
+    {
+      "id": "ipip-imagination",
+      "topic": "personality",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "Where does your imagination show up in your everyday life?",
+      "why": "This is an optional reflection adapted from a public-domain IPIP item. It is not a scored personality assessment, a label, or a prediction of relationship success.",
+      "provenance": {
+        "kind": "adapted_public_domain_item",
+        "source": "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "permission": "https://ipip.ori.org/newPermission.htm",
+        "original_item": "Have a vivid imagination.",
+        "attribution": "International Personality Item Pool, Goldberg Big-Five Factor Markers",
+        "validation": "Adapted conversational wording; not a validated scale."
+      },
+      "optional": true
+    },
+    {
+      "id": "ipip-conversation",
+      "topic": "personality",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What helps you enjoy starting a conversation with someone new?",
+      "why": "This is an optional reflection adapted from a public-domain IPIP item. It is not a scored personality assessment, a label, or a prediction of relationship success.",
+      "provenance": {
+        "kind": "adapted_public_domain_item",
+        "source": "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "permission": "https://ipip.ori.org/newPermission.htm",
+        "original_item": "Start conversations.",
+        "attribution": "International Personality Item Pool, Goldberg Big-Five Factor Markers",
+        "validation": "Adapted conversational wording; not a validated scale."
+      },
+      "optional": true
+    },
+    {
+      "id": "ipip-details",
+      "topic": "personality",
+      "contexts": [
+        "single",
+        "new_connection",
+        "couple"
+      ],
+      "text": "What small details do you enjoy noticing?",
+      "why": "This is an optional reflection adapted from a public-domain IPIP item. It is not a scored personality assessment, a label, or a prediction of relationship success.",
+      "provenance": {
+        "kind": "adapted_public_domain_item",
+        "source": "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "permission": "https://ipip.ori.org/newPermission.htm",
+        "original_item": "Pay attention to details.",
+        "attribution": "International Personality Item Pool, Goldberg Big-Five Factor Markers",
+        "validation": "Adapted conversational wording; not a validated scale."
+      },
+      "optional": true
+    }
+  ]
+}

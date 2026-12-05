@@ -1,0 +1,13 @@
+Brain Match open conversation content
+
+Copyright 2026 Turing Creative LLC. Original Brain Match question wording and prompts in question-bank.json and prompts.json are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt them, including commercially, under the license conditions, including appropriate attribution, a link to the license, and an indication of changes.
+
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Suggested attribution: Brain Match / Turing Creative LLC, Brain Match open conversation content, https://brainmatch.love/, CC BY 4.0; identify your changes.
+
+Items individually marked adapted_public_domain_item identify their underlying public-domain International Personality Item Pool wording and sources. This notice does not place additional restrictions on that public-domain material. IPIP permission: https://ipip.ori.org/newPermission.htm
+
+These are optional conversation prompts. The adapted selection is not a complete or validated personality scale. Neither the wording nor the license establishes effectiveness for matchmaking.
+
+This license covers only the named public content files. It does not license personal records, research participant data, trademarks, the existing BrainMatch app, or the unreleased matching framework.

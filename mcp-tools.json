@@ -1,0 +1,1447 @@
+{
+  "format": "brainmatch-public-mcp-tool-catalog",
+  "format_version": "1.0.0",
+  "name": "Love MCP",
+  "title": "Love MCP by Brain Match",
+  "service_version": "0.1.0",
+  "contract_version": "1.1.0",
+  "canonical_url": "https://brainmatch.love/",
+  "catalog_url": "https://brainmatch.love/mcp-tools.json",
+  "mcp_endpoint": "https://brainmatch.love/mcp",
+  "transport": "streamable-http",
+  "authentication": {
+    "public_tools": "none",
+    "type": "none",
+    "required": false,
+    "credentials_required": [],
+    "scopes": [],
+    "note": "Authentication: None (anonymous public access). No API key, bearer token, OAuth client ID or client secret is required."
+  },
+  "scope": "public_guidance_only",
+  "matching_released": false,
+  "private_account_access": false,
+  "accepts_personal_answers": false,
+  "ai_matching_enabled": false,
+  "generated_from": "MCP tools/list through the official SDK and the registered public server.",
+  "authority": "This is a generated documentation snapshot, not an official Registry listing or a new MCP discovery standard. The connected server tools/list response is authoritative at runtime.",
+  "tools": [
+    {
+      "name": "brain",
+      "title": "Brain — Welcome to Brain Match",
+      "description": "Read the clickable Love MCP tool menu and truthful service availability. Does not access personal data.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "brain"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "public_information_only"
+              },
+              "name": {
+                "type": "string",
+                "const": "Love MCP"
+              },
+              "title": {
+                "type": "string",
+                "const": "Love MCP by Brain Match"
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "domain": {
+                "type": "string",
+                "const": "https://brainmatch.love"
+              },
+              "menu": {
+                "minItems": 5,
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "tool": {
+                      "type": "string",
+                      "enum": [
+                        "brain",
+                        "neuron",
+                        "brain_map",
+                        "vision",
+                        "heart"
+                      ]
+                    },
+                    "title": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "explanation": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "tool",
+                    "title",
+                    "explanation"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "privacy_url": {
+                "type": "string",
+                "const": "https://brainmatch.love/privacy"
+              },
+              "tools_url": {
+                "type": "string",
+                "const": "https://brainmatch.love/tools"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "name",
+              "title",
+              "version",
+              "domain",
+              "menu",
+              "privacy_url",
+              "tools_url",
+              "note"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "brain"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "error"
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "question_id_required",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "neuron",
+      "title": "Neuron — One thoughtful question",
+      "description": "Get one optional relationship or profile question, including attributed public-domain IPIP adaptations. Pass public question IDs, a topic and a broad context only. Never send raw answers, journals, chat history, names, or other private content.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "answered_ids": {
+            "default": [],
+            "maxItems": 24,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "care-small-gesture",
+                "appreciation-small-moment",
+                "listening-feel-heard",
+                "together-ordinary-day",
+                "intentions-room-to-grow",
+                "curiosity-share-interest",
+                "couple-moment-to-repeat",
+                "appreciation-in-own-words",
+                "profile-name",
+                "profile-pronouns",
+                "profile-gender",
+                "profile-interested-in",
+                "profile-education",
+                "profile-height",
+                "profile-religion",
+                "profile-hobbies",
+                "profile-languages",
+                "profile-work",
+                "profile-pets",
+                "profile-family-future",
+                "ipip-curiosity-about-people",
+                "ipip-imagination",
+                "ipip-conversation",
+                "ipip-details"
+              ]
+            }
+          },
+          "skipped_ids": {
+            "default": [],
+            "maxItems": 24,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "care-small-gesture",
+                "appreciation-small-moment",
+                "listening-feel-heard",
+                "together-ordinary-day",
+                "intentions-room-to-grow",
+                "curiosity-share-interest",
+                "couple-moment-to-repeat",
+                "appreciation-in-own-words",
+                "profile-name",
+                "profile-pronouns",
+                "profile-gender",
+                "profile-interested-in",
+                "profile-education",
+                "profile-height",
+                "profile-religion",
+                "profile-hobbies",
+                "profile-languages",
+                "profile-work",
+                "profile-pets",
+                "profile-family-future",
+                "ipip-curiosity-about-people",
+                "ipip-imagination",
+                "ipip-conversation",
+                "ipip-details"
+              ]
+            }
+          },
+          "context": {
+            "default": "single",
+            "type": "string",
+            "enum": [
+              "single",
+              "new_connection",
+              "couple"
+            ]
+          },
+          "topic": {
+            "default": "all",
+            "type": "string",
+            "enum": [
+              "all",
+              "care",
+              "appreciation",
+              "listening",
+              "time_together",
+              "intentions",
+              "curiosity",
+              "profile",
+              "personality"
+            ]
+          }
+        },
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "neuron"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "question_available"
+              },
+              "question_id": {
+                "type": "string",
+                "enum": [
+                  "care-small-gesture",
+                  "appreciation-small-moment",
+                  "listening-feel-heard",
+                  "together-ordinary-day",
+                  "intentions-room-to-grow",
+                  "curiosity-share-interest",
+                  "couple-moment-to-repeat",
+                  "appreciation-in-own-words",
+                  "profile-name",
+                  "profile-pronouns",
+                  "profile-gender",
+                  "profile-interested-in",
+                  "profile-education",
+                  "profile-height",
+                  "profile-religion",
+                  "profile-hobbies",
+                  "profile-languages",
+                  "profile-work",
+                  "profile-pets",
+                  "profile-family-future",
+                  "ipip-curiosity-about-people",
+                  "ipip-imagination",
+                  "ipip-conversation",
+                  "ipip-details"
+                ]
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "topic": {
+                "type": "string",
+                "enum": [
+                  "care",
+                  "appreciation",
+                  "listening",
+                  "time_together",
+                  "intentions",
+                  "curiosity",
+                  "profile",
+                  "personality"
+                ]
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provenance": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "const": "original"
+                      },
+                      "author": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "license": {
+                        "type": "string",
+                        "const": "CC-BY-4.0"
+                      },
+                      "validation": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "author",
+                      "license",
+                      "validation"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "const": "adapted_public_domain_item"
+                      },
+                      "source": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "permission": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "original_item": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "attribution": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "validation": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "source",
+                      "permission",
+                      "original_item",
+                      "attribution",
+                      "validation"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "can_skip": {
+                "type": "boolean",
+                "const": true
+              },
+              "can_pause": {
+                "type": "boolean",
+                "const": true
+              },
+              "answer_destination": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "question_id",
+              "question",
+              "topic",
+              "why",
+              "provenance",
+              "can_skip",
+              "can_pause",
+              "answer_destination"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "neuron"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "questions_exhausted"
+              },
+              "question_id": {
+                "type": "null"
+              },
+              "question": {
+                "type": "null"
+              },
+              "complete": {
+                "type": "boolean",
+                "const": true
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "question_id",
+              "question",
+              "complete",
+              "message"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "neuron"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "error"
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "question_id_required",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "brain_map",
+      "title": "Brain Map — Understand your choices",
+      "description": "Read why a public question is asked, or explain planned saving, discoverability, selected sharing, revocation and deletion. Never accesses or changes personal records. Brain names are metaphors, not neuroscience.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "view": {
+            "default": "privacy",
+            "type": "string",
+            "enum": [
+              "privacy",
+              "question"
+            ]
+          },
+          "question_id": {
+            "type": "string",
+            "enum": [
+              "care-small-gesture",
+              "appreciation-small-moment",
+              "listening-feel-heard",
+              "together-ordinary-day",
+              "intentions-room-to-grow",
+              "curiosity-share-interest",
+              "couple-moment-to-repeat",
+              "appreciation-in-own-words",
+              "profile-name",
+              "profile-pronouns",
+              "profile-gender",
+              "profile-interested-in",
+              "profile-education",
+              "profile-height",
+              "profile-religion",
+              "profile-hobbies",
+              "profile-languages",
+              "profile-work",
+              "profile-pets",
+              "profile-family-future",
+              "ipip-curiosity-about-people",
+              "ipip-imagination",
+              "ipip-conversation",
+              "ipip-details"
+            ]
+          }
+        },
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "brain_map"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "public_information_only"
+              },
+              "no_sale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ai_processing": {
+                "type": "string",
+                "minLength": 1
+              },
+              "saving": {
+                "type": "string",
+                "minLength": 1
+              },
+              "discoverability": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pictures": {
+                "type": "string",
+                "minLength": 1
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sharing": {
+                "type": "string",
+                "minLength": 1
+              },
+              "explanations": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revocation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "deletion": {
+                "type": "string",
+                "minLength": 1
+              },
+              "current_limitation": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "no_sale",
+              "ai_processing",
+              "saving",
+              "discoverability",
+              "pictures",
+              "notes",
+              "sharing",
+              "explanations",
+              "revocation",
+              "deletion",
+              "current_limitation"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "brain_map"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "question_explanation"
+              },
+              "question_id": {
+                "type": "string",
+                "enum": [
+                  "care-small-gesture",
+                  "appreciation-small-moment",
+                  "listening-feel-heard",
+                  "together-ordinary-day",
+                  "intentions-room-to-grow",
+                  "curiosity-share-interest",
+                  "couple-moment-to-repeat",
+                  "appreciation-in-own-words",
+                  "profile-name",
+                  "profile-pronouns",
+                  "profile-gender",
+                  "profile-interested-in",
+                  "profile-education",
+                  "profile-height",
+                  "profile-religion",
+                  "profile-hobbies",
+                  "profile-languages",
+                  "profile-work",
+                  "profile-pets",
+                  "profile-family-future",
+                  "ipip-curiosity-about-people",
+                  "ipip-imagination",
+                  "ipip-conversation",
+                  "ipip-details"
+                ]
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "explanation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provenance": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "const": "original"
+                      },
+                      "author": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "license": {
+                        "type": "string",
+                        "const": "CC-BY-4.0"
+                      },
+                      "validation": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "author",
+                      "license",
+                      "validation"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "const": "adapted_public_domain_item"
+                      },
+                      "source": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "permission": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "original_item": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "attribution": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "validation": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "source",
+                      "permission",
+                      "original_item",
+                      "attribution",
+                      "validation"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "can_skip": {
+                "type": "boolean",
+                "const": true
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "question_id",
+              "question",
+              "explanation",
+              "provenance",
+              "can_skip"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "brain_map"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "error"
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "question_id_required",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "vision",
+      "title": "Vision — Your profile choices",
+      "description": "Read optional profile-field and three-photo guidance. Does not receive, inspect, infer traits from, store, or share photographs or personal profile details.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "vision"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "guidance_only"
+              },
+              "maximum_profile_photos": {
+                "type": "number",
+                "const": 3
+              },
+              "uploads_enabled": {
+                "type": "boolean",
+                "const": false
+              },
+              "profile_fields": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "profile_preferences": {
+                "type": "object",
+                "properties": {
+                  "version": {
+                    "type": "string",
+                    "const": "2026-12-04.3"
+                  },
+                  "gender": {
+                    "type": "object",
+                    "properties": {
+                      "field": {
+                        "type": "string",
+                        "const": "gender"
+                      },
+                      "label": {
+                        "type": "string",
+                        "const": "Your gender"
+                      },
+                      "choices": {
+                        "minItems": 4,
+                        "maxItems": 4,
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "value": {
+                              "type": "string",
+                              "enum": [
+                                "man",
+                                "woman",
+                                "non_binary",
+                                "other"
+                              ]
+                            },
+                            "label": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "value",
+                            "label"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "free_text_for": {
+                        "type": "string",
+                        "const": "other"
+                      },
+                      "free_text_max_length": {
+                        "type": "number",
+                        "const": 100
+                      },
+                      "can_skip": {
+                        "type": "boolean",
+                        "const": true
+                      }
+                    },
+                    "required": [
+                      "field",
+                      "label",
+                      "choices",
+                      "free_text_for",
+                      "free_text_max_length",
+                      "can_skip"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "interested_in": {
+                    "type": "object",
+                    "properties": {
+                      "field": {
+                        "type": "string",
+                        "const": "interested_in"
+                      },
+                      "label": {
+                        "type": "string",
+                        "const": "Who would you like to meet?"
+                      },
+                      "choices": {
+                        "minItems": 4,
+                        "maxItems": 4,
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "value": {
+                              "type": "string",
+                              "enum": [
+                                "men",
+                                "women",
+                                "non_binary",
+                                "everyone"
+                              ]
+                            },
+                            "label": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "value",
+                            "label"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "allow_multiple": {
+                        "type": "boolean",
+                        "const": true
+                      },
+                      "exclusive_choice": {
+                        "type": "string",
+                        "const": "everyone"
+                      },
+                      "can_skip": {
+                        "type": "boolean",
+                        "const": true
+                      }
+                    },
+                    "required": [
+                      "field",
+                      "label",
+                      "choices",
+                      "allow_multiple",
+                      "exclusive_choice",
+                      "can_skip"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "matching_rule": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "privacy_rule": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "version",
+                  "gender",
+                  "interested_in",
+                  "matching_rule",
+                  "privacy_rule"
+                ],
+                "additionalProperties": false
+              },
+              "field_rules": {
+                "type": "string",
+                "minLength": 1
+              },
+              "photo_rules": {
+                "type": "string",
+                "minLength": 1
+              },
+              "library_rules": {
+                "type": "string",
+                "minLength": 1
+              },
+              "current_limitation": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "maximum_profile_photos",
+              "uploads_enabled",
+              "profile_fields",
+              "profile_preferences",
+              "field_rules",
+              "photo_rules",
+              "library_rules",
+              "current_limitation"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "vision"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "error"
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "question_id_required",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "heart",
+      "title": "Heart",
+      "description": "Read matching and connection availability, separate consent choices, and planned sharing of selected answers with selected recipients after a match. Does not accept or access private data, create matches, or perform sharing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "heart"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "guidance_only"
+              },
+              "ai_matching_enabled": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_method": {
+                "type": "string",
+                "minLength": 1
+              },
+              "permissions": {
+                "type": "object",
+                "properties": {
+                  "matching_use": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "recipient_visibility": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ai_processing": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "matching_use",
+                  "recipient_visibility",
+                  "ai_processing"
+                ],
+                "additionalProperties": false
+              },
+              "matching_grants_answer_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "after_matching": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "explanation_rule": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revocation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "current_limitation": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "ai_matching_enabled",
+              "matching_method",
+              "permissions",
+              "matching_grants_answer_access",
+              "after_matching",
+              "explanation_rule",
+              "revocation",
+              "current_limitation"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "contract_version": {
+                "type": "string",
+                "const": "1.1.0"
+              },
+              "tool": {
+                "type": "string",
+                "const": "heart"
+              },
+              "action_performed": {
+                "type": "boolean",
+                "const": false
+              },
+              "matching_released": {
+                "type": "boolean",
+                "const": false
+              },
+              "private_account_access": {
+                "type": "boolean",
+                "const": false
+              },
+              "status": {
+                "type": "string",
+                "const": "error"
+              },
+              "code": {
+                "type": "string",
+                "enum": [
+                  "question_id_required",
+                  "internal_error"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "contract_version",
+              "tool",
+              "action_performed",
+              "matching_released",
+              "private_account_access",
+              "status",
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
