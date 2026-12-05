@@ -230,7 +230,7 @@
         "new_connection",
         "couple"
       ],
-      "text": "Who would you like to meet: men, women, non-binary people, or everyone? You can choose more than one specific group, or skip for now.",
+      "text": "Who would you like to meet: men, women, non-binary, or everyone? You can choose more than one specific group, or skip for now.",
       "why": "Everyone is an explicit choice that includes all self-described genders. Nothing is selected by default. Future introductions require both people’s stated preferences to agree and both to permit matching use; other eligibility checks still apply. Preferences are not automatically shared or saved by this public tool.",
       "optional": true,
       "provenance": {
